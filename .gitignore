@@ -1,0 +1,35 @@
+# Build artifacts
+/target/
+*.exe
+*.pdb
+*.d
+
+# Local test artifacts produced by verify.ps1
+/savedir/
+r.json
+r.html
+r200.json
+r999.json
+r_httpbin.json
+run.log
+payloads.json
+users.txt
+passes.txt
+custom_req.txt
+regexlist.txt
+jar.txt
+match_cookie.txt
+match_json.txt
+match_ua.txt
+match_tls.txt
+
+# Generated TLS test certificates (tls_slow_server.py recreates them)
+slow_ca.crt
+slow_ca.key
+
+# Verification harness kept locally only (not published)
+/_harness/
+verify.ps1
+verify.sh
+tls_slow_server.py
+waf_site.py
