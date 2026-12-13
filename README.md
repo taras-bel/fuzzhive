@@ -147,8 +147,9 @@ scheme and host, falling back to the `Host` header.
 
 ## Roadmap
 
-- Mobile UI for Android and iOS (basic interface): the frontend will be
-  built with SolidJS or Rust.
+- Mobile UI for Android and iOS (basic interface): Tauri v2 mobile shell
+  with a SolidJS UI over the shared Rust core. Scans run in an Android
+  foreground service; iOS uses burst scans because of background limits.
 
 ## Limitations
 
