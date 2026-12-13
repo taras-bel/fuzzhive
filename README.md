@@ -181,6 +181,7 @@ src/detect.rs        detection signatures, XSS context analysis, echo filtering
 src/config.rs        payload sets, tampers, technique selection
 src/report.rs        JSON/HTML report writers
 src/jwt.rs           offline JWT analysis
+mobile/              Tauri v2 + SolidJS mobile shell (Android/iOS)
 build.ps1            build + copy binary helper
 ```
 

@@ -28,3 +28,20 @@ jobs:
           targets: aarch64-apple-ios
       - name: cargo check (aarch64-apple-ios)
         run: cargo check --target aarch64-apple-ios
+
+  check-mobile:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Frontend deps
+        run: npm ci
+        working-directory: mobile
+      - name: Frontend build
+        run: npm run build
+        working-directory: mobile
+      - name: Rust check (Tauri shell)
+        run: cargo check --manifest-path mobile/src-tauri/Cargo.toml
